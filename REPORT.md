@@ -31,5 +31,14 @@ Segment 3: Heavy voice users with an average of 895.44 call minutes (616 custome
 
 ## Part C — Support messages
 
-1. My estimate of macro-F1, and how I got it:
-2. The words my model relies on most for each topic, and what that told me:
+1. My estimate of macro-F1, and how I got it: TF-IDF with Logistic Regression achieved a macro-F1 of 0.7959 in stratified 5-fold cross-validation and 0.8020 on a separate 20% validation set.
+2. The words my model relies on most for each topic, and what that told me: The most important words were identified using the model coefficients:
+
+Account: profile, number, family, members, contract — related to account management.
+
+Billing: payment, invoice, total, price, fee — related to payments and charges.
+
+Device: router, sim, modem, damaged, overheats — related to device problems.
+
+Network: signal, dropping, delayed, website, network — related to connection problems.
+Most of these words match the actual topics, while common words such as "to", "my" and "was" are less informative. Reference codes were removed to avoid misleading predictions.
